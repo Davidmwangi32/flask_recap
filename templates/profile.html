@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='styles.css')}}">
+</head>
+<body>
+    <header>
+        <h1>
+            User Profile Page
+        </h1>
+    </header>
+    <main>
+        <h2>Hello, {{user}}!</h2>
+        <p>Welcome to your personal profile dashboard.</p>
+        <p>You are viewing the profile for user:<strong>{{user}}</strong></p>
+        <p><a href="/home">Back to Home Page.</a></p>
+    </main>
+</body>
+</html>
